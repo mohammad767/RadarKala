@@ -1,0 +1,26 @@
+# --- Core Framework & Web Server ---
+Django>=4.2,<5.0
+gunicorn>=21.2.0
+django-environ>=0.10.0
+
+# --- Database ---
+psycopg2-binary>=2.9.9
+
+# --- Asynchronous Tasks, Broker & Cache ---
+celery>=5.3.6
+redis==5.2.1
+django-redis==5.4.0
+django-celery-beat>=2.5.0
+
+# --- Web Scraping ---
+httpx>=0.27.0
+beautifulsoup4>=4.12.3
+
+# --- Telegram Integration & API ---
+python-telegram-bot>=21.0
+djangorestframework>=3.14.0
+
+# --- Utilities (Persian Dates & Images) ---
+jdatetime>=4.1.1
+python-dateutil>=2.8.2
+Pillow==10.1.0
