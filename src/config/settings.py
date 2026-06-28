@@ -40,7 +40,7 @@ INSTALLED_APPS = [
     'django_celery_beat',
     
     # --- Local Apps (آینده) ---
-    # 'users',
+    'user',
     # 'products',
     # 'bot',
 ]

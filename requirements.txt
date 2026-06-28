@@ -18,6 +18,7 @@ beautifulsoup4>=4.12.3
 
 # --- Telegram Integration & API ---
 python-telegram-bot>=21.0
+pyTelegramBotAPI
 djangorestframework>=3.14.0
 
 # --- Utilities (Persian Dates & Images) ---
